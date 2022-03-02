@@ -1,8 +1,8 @@
 # Overview
-This express application presents a working example of a Single Sign On method through lissi-Connect using `passportJS` and `openid-client` strategy.
+This express application presents a working example of a Single Sign-On method through lissi-Connect using `passportJS` and `openid-client` strategy.
 
 # Getting started
-## Quick start
+## Quickstart
 
 Clone this repository using `git clone https://github.com/lissi-id/lissi-oidc-nodejs-sample.git`
 
