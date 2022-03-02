@@ -1,5 +1,6 @@
 # Overview
-This guide through page presents and highlights the working process of the components of the nodeJS application.
+This guide outlines how `Lissi Connect` can be integrated into a `Node.js` application using `Passport.js`.
+On this page the highlighted files are as described:
 
 **Component tree**
 - `app.js`
@@ -16,8 +17,6 @@ This guide through page presents and highlights the working process of the compo
  - `error.ejs`
  - `user.ejs`
 
-This guide page focuses only on the marked files as they contains information to properly setup the connection to lissi-oidc
-------
 
 ## **`strategies/lissiOIDC.js`**
 This file defines and configures the passport strategy to a successful connection to lissi-oidc. We are using the pre-configured [`openid-client`](https://www.passportjs.org/packages/openid-client/) strategy to retrieves the information about the issuer through `.web-finger` URLS specified by the issuer using the `Issuer.dicover([issuer])` method
